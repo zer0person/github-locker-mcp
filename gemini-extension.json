@@ -1,0 +1,8 @@
+{
+  "name": "github-locker",
+  "version": "1.0.0",
+  "description": "Find open-source GitHub projects by task, see trending repos and read plain-language summaries from the GitHub.Locker catalog.",
+  "mcpServers": {
+    "github-locker": { "httpUrl": "https://github.locker/mcp" }
+  }
+}

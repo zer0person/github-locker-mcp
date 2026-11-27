@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "locker.github/catalog",
+  "title": "GitHub.Locker",
+  "description": "Find open-source GitHub projects by task, see trending repos and read plain-language summaries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.locker",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://github.locker/mcp"
+    }
+  ]
+}

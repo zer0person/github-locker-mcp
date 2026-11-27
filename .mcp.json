@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "github-locker": { "type": "http", "url": "https://github.locker/mcp" }
+  }
+}

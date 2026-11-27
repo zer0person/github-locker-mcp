@@ -1,0 +1,15 @@
+{
+  "name": "github-locker",
+  "description": "The GitHub.Locker catalog for Claude Code: find, compare and follow open-source GitHub projects.",
+  "owner": {
+    "name": "GitHub.Locker",
+    "url": "https://github.locker"
+  },
+  "plugins": [
+    {
+      "name": "github-locker",
+      "source": "./",
+      "description": "Find open-source GitHub projects by task, see trending repos and read plain-language summaries from the GitHub.Locker catalog."
+    }
+  ]
+}
