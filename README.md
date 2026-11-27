@@ -61,6 +61,14 @@ gemini extensions install https://github.com/zer0person/github-locker-mcp
 url = "https://github.locker/mcp"
 ```
 
+**Hermes Agent**
+
+```bash
+hermes plugins install github-locker
+```
+
+(from the plugin catalog once listed; until then `hermes plugins install https://github.com/zer0person/github-locker-mcp`)
+
 **Any other client:** point it at `https://github.locker/mcp` as a Streamable HTTP server.
 
 ## Agent skill
@@ -96,6 +104,10 @@ More: https://github.locker/explore?q=self-hosted%20notes
 - One project as markdown: `https://github.locker/<owner>/<repo>/README.md`
 - The site explained for AI assistants: [github.locker/llms.txt](https://github.locker/llms.txt)
 - Daily rankings: [today](https://github.locker/hot/today), [this week](https://github.locker/hot/week), [this month](https://github.locker/hot/month)
+
+## Privacy
+
+The server is read-only and needs no account. It answers from GitHub.Locker's public catalog and stores nothing about the caller; tool calls are logged only as the tool name and response time. Site policy: [github.locker/privacy](https://github.locker/privacy).
 
 ## License
 
