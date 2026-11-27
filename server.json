@@ -3,8 +3,29 @@
   "name": "locker.github/catalog",
   "title": "GitHub.Locker",
   "description": "Find open-source GitHub projects by task, see trending repos and read plain-language summaries.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://github.locker",
+  "repository": {
+    "url": "https://github.com/zer0person/github-locker-mcp",
+    "source": "github",
+    "id": "1473880007"
+  },
+  "icons": [
+    {
+      "src": "https://github.locker/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://github.locker/icons/app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
