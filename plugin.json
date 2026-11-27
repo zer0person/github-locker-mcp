@@ -3,9 +3,27 @@
   "name": "github-locker",
   "version": "1.0.0",
   "description": "Find open-source GitHub projects by task, see trending repos and read plain-language summaries from the GitHub.Locker catalog. Read-only, no sign-in.",
-  "author": { "name": "GitHub.Locker", "url": "https://github.locker" },
+  "author": {
+    "name": "GitHub.Locker",
+    "url": "https://github.locker"
+  },
   "homepage": "https://github.locker",
   "repository": "https://github.com/zer0person/github-locker-mcp",
   "license": "MIT",
-  "keywords": ["github", "open-source", "search", "trending", "mcp"]
+  "keywords": [
+    "github",
+    "open-source",
+    "search",
+    "trending",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "github-locker": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
 }
